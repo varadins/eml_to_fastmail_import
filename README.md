@@ -1,4 +1,4 @@
-# eml_to_fastmail_import
+# EML-Bulk-File-Importer-for-FastMail
 A python script to bulk upload .EML files to FastMail via IMAP.  
 
 # FastMail .EML Bulk Importer
